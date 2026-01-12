@@ -1,0 +1,21 @@
+body{ 
+    background-color: gray; 
+    text-align: center;
+}
+.container{
+    border: 15px white;
+    padding: 20px;
+    margin: 30px;
+    border-style: double;
+    border-width: thin;
+}
+img {
+    width: 40%;
+    display: block;
+    margin: auto;
+}
+.button{
+    background-color: red;
+    border-color: red;
+    color: white;
+}
