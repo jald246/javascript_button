@@ -1,10 +1,9 @@
-let clickNum =0;
-let speed = 500;
+let count = 0;
 
 let button = document.querySelector("button");
-let displayNum = document.getElementById("clicks");
+let display = document.getElementById("clicks");
 
 function btnPressed() {
-  clickNum += 1;
-  displayNum.textContent = clickNum;
+  count += 1;
+  display.textContent = count;
 }
