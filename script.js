@@ -6,4 +6,4 @@ let display = document.getElementById("clicks");
 function btnPressed() {
   count += 1;
   display.textContent = count;
-}
+} 
